@@ -11,8 +11,31 @@ To write a Python program that handles an **IndexError** when trying to access a
 3. Print the result based on whether the index access succeeds or fails.
 
 ## 🧾 Program
-Add code here
+
+**Source File:** [avoid_index_error.py](programs/avoid_index_error.py)
+
+```python
+# Exception Handling in Python: Avoiding Index Errors
+
+list1 = [10, 20, 30]
+
+try:
+    print("Element at index 5:", list1[5])
+except IndexError:
+    print("You're out of list range")
+```
+
+![avoid_index_error.py Source Code](screenshots/avoid_index_error_code.png)
 
 ## Output
 
+```text
+You're out of list range
+```
+
 ## Result
+
+The Python program using a `try...except` block to handle `IndexError` when accessing an out-of-range list index was implemented, executed, and verified successfully.
+
+![avoid_index_error.py Execution Result](screenshots/avoid_index_error_output.png)
+
